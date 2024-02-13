@@ -27,7 +27,7 @@ Space Super Attack
 ## Items:  ## 
 5
 
-# Playable Characters:# 
+# Playable Characters:
 
 ### Character 1:
 Health Points: 1000
