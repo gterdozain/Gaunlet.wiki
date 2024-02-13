@@ -8,22 +8,28 @@ The enemies appear from enemy spawners that can be destroyed, the enemy spawn ra
 
 # Controls:
 
-WASD: movement.
+## Movement
+W: Up
+A: Left
+S: Down
+D: Right
+
+
+## Combat
 Left Click: Main Attack
 Right Click: Magic Attack
-Space Super Attack
+Space: Super Attack
 
 
 
-
-## Active Player: ##  
-1
-
-
-## Player Character: 
+## Playable Character: 
 4
-## Enemy: 
+
+
+## Enemies: 
 5
+
+
 ## Items:  
 5
 
