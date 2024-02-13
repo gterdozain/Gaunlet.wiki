@@ -8,14 +8,14 @@ The enemies appear from enemy spawners that can be destroyed, the enemy spawn ra
 
 # Controls:
 
-## Movement
+## Movement:
 W: Up
 A: Left
 S: Down
 D: Right
 
 
-## Combat
+## Combat:
 Left Click: Main Attack
 Right Click: Magic Attack
 Space: Super Attack
