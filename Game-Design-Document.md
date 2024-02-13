@@ -29,21 +29,21 @@ Space Super Attack
 
 # Playable Characters:# 
 
-### Character 1:### 
+### Character 1:
 Health Points: 1000
 Armor Points: 30
 Attack Points: 50
 Attack Speed: 2 DPS
 Speed Points: 100
 
-### Character 2:###
+### Character 2:
 Health Points: 10
 Armor Points: 400
 Attack Points: 500
 Attack Speed: 0.5 DPS
 Speed Points: 1
 
-###Character 3:###
+###Character 3:
 Health Points: 700
 Armor Points: 20
 Attack Points: 20
@@ -51,7 +51,7 @@ Attack Speed: 2.5 DPS
 Speed Points: 150
 
 
-###Character 4:###
+###Character 4:
 Health Points: 1500
 Armor Points: 50
 Attack Points: 10
