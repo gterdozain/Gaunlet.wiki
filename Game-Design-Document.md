@@ -9,17 +9,17 @@ The enemies appear from enemy spawners that can be destroyed, the enemy spawn ra
 # Controls:
 
 ## Movement:
-W: Up 
-A: Left 
-S: Down 
-D: Right 
+* W: Up 
+* A: Left 
+* S: Down 
+* D: Right 
 
 
 
 ## Combat:
-Left Click: Main Attack
-Right Click: Magic Attack
-Space: Super Attack
+* Left Click: Main Attack
+* Right Click: Magic Attack
+* Space: Super Attack
 
 
 
@@ -28,36 +28,38 @@ The Player will be able to choose between 4 diferent characters
 
 ### Character 1:
 
-Health Points: 1000  
-Armor Points: 30  
-Attack Points: 50   
-Attack Speed: 2 DPS  
-Speed Points: 100 
+* Health Points: 1000  
+* Armor Points: 30  
+* Attack Points: 50   
+* Attack Speed: 2 DPS  
+* Speed Points: 100 
 
 
 ### Character 2: 
 
-Health Points: 10  
-Armor Points: 4000  
-Attack Points: 500   
-Attack Speed: 0.5 DPS  
-Speed Points: 1 
+* Health Points: 10  
+* Armor Points: 4000  
+* Attack Points: 500   
+* Attack Speed: 0.5 DPS  
+* Speed Points: 1 
 
 
 ### Character 3:
-Health Points: 700  
-Armor Points: 20 
-Attack Points: 20   
-Attack Speed: 2.5 DPS  
-Speed Points: 150  
+
+* Health Points: 700  
+* Armor Points: 20 
+* Attack Points: 20   
+* Attack Speed: 2.5 DPS  
+* Speed Points: 150  
 
 
 ### Character 4:
-Health Points: 1500  
-Armor Points: 50  
-Attack Points: 10   
-Attack Speed: 5 DPS  
-Speed Points: 175 
+
+* Health Points: 1500  
+* Armor Points: 50  
+* Attack Points: 10   
+* Attack Speed: 5 DPS  
+* Speed Points: 175 
 
 
 ## Enemies: 
