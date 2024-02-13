@@ -1,4 +1,4 @@
-# Gameplay Explanation:### # 
+# Gameplay Explanation: # 
 The player will choose a player character to start, once the game starts the player will have a score of 0 and for killing an enemy that adds 100 points to the score, stepping over the gold you add 500 points in the score.
 
 To open doors the player will need a key. Any key works with any door so you can have multiple keys to open multiple doors.
@@ -22,18 +22,8 @@ Space: Super Attack
 
 
 
-## Playable Character: 
-4
-
-
-## Enemies: 
-5
-
-
-## Items:  
-5
-
 # Playable Characters:
+The Player will be able to choose between 4 diferent characters
 
 ### Character 1:
 
@@ -67,4 +57,13 @@ Armor Points: 50
 Attack Points: 10   
 Attack Speed: 5 DPS  
 Speed Points: 175 
+
+
+## Enemies: 
+5
+
+
+## Items:  
+5
+
  
