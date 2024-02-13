@@ -1,4 +1,4 @@
-# Gameplay Explanation:# 
+# Gameplay Explanation:### # 
 The player will choose a player character to start, once the game starts the player will have a score of 0 and for killing an enemy that adds 100 points to the score, stepping over the gold you add 500 points in the score.
 
 To open doors the player will need a key. Any key works with any door so you can have multiple keys to open multiple doors.
@@ -20,40 +20,45 @@ Space Super Attack
 1
 
 
-## Player Character: ## 
+## Player Character: 
 4
-## Enemy: ## 
+## Enemy: 
 5
-## Items:  ## 
+## Items:  
 5
 
 # Playable Characters:
 
 ### Character 1:
-Health Points: 1000
-Armor Points: 30
-Attack Points: 50
-Attack Speed: 2 DPS
-Speed Points: 100
 
-### Character 2:
-Health Points: 10
-Armor Points: 400
-Attack Points: 500
-Attack Speed: 0.5 DPS
-Speed Points: 1
-
-###Character 3:
-Health Points: 700
-Armor Points: 20
-Attack Points: 20
-Attack Speed: 2.5 DPS
-Speed Points: 150
+Health Points: 1000  
+Armor Points: 30  
+Attack Points: 50   
+Attack Speed: 2 DPS  
+Speed Points: 100 
 
 
-###Character 4:
-Health Points: 1500
-Armor Points: 50
-Attack Points: 10
-Attack Speed: 5 DPS
-Speed Points: 175
+### Character 2: 
+
+Health Points: 10  
+Armor Points: 4000  
+Attack Points: 500   
+Attack Speed: 0.5 DPS  
+Speed Points: 1 
+
+
+### Character 3:
+Health Points: 700  
+Armor Points: 20 
+Attack Points: 20   
+Attack Speed: 2.5 DPS  
+Speed Points: 150  
+
+
+### Character 4:
+Health Points: 1500  
+Armor Points: 50  
+Attack Points: 10   
+Attack Speed: 5 DPS  
+Speed Points: 175 
+ 
