@@ -63,7 +63,29 @@ The Player will be able to choose between 4 diferent characters
 
 
 ## Enemies: 
-5
+ There will be 5 types of enemies:
+
+
+### Melee:
+
+This enemy will go to attack you once he sees you and will chase you until he dies.
+
+### Ranger:
+
+This enemy will shoot you if you enter into its range of attack if it spots you.
+
+### Environmental
+
+This enemy will be like an obstacle that will damage the player overtime, if it touches the player
+
+### Tank
+
+This enemy will resist multiple attacks from the player but it won’t chase the player down like a melee.
+
+### Death
+
+This enemy will always go after you if you don’t have visual contact with it but if it touches the player it will instakill the player.
+
 
 
 ## Items:  
