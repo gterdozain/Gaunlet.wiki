@@ -14,16 +14,18 @@ Right Click: Magic Attack
 Space Super Attack
 
 
-## Level: 5
 
-## Active Player: 1##  
 
-## Player Character: 4## 
+## Active Player: ##  
+1
 
-## Enemy: 5## 
 
-## Items:  5## 
-
+## Player Character: ## 
+4
+## Enemy: ## 
+5
+## Items:  ## 
+5
 
 # Playable Characters:# 
 
