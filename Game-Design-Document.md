@@ -70,22 +70,51 @@ The Player will be able to choose between 4 diferent characters
 
 This enemy will go to attack you once he sees you and will chase you until he dies.
 
+* Health Points: 
+* Armor Points:   
+* Attack Points:    
+* Attack Speed:  DPS  
+* Speed Points:  
+
 ### Ranger:
 
 This enemy will shoot you if you enter into its range of attack if it spots you.
+
+* Health Points:  
+* Armor Points:  
+* Attack Points:   
+* Attack Speed:  DPS  
+* Speed Points:  
 
 ### Environmental
 
 This enemy will be like an obstacle that will damage the player overtime, if it touches the player
 
+* Health Points:  
+* Armor Points: 
+* Attack Points:   
+* Attack Speed: DPS  
+* Speed Points: 
+
 ### Tank
 
 This enemy will resist multiple attacks from the player but it won’t chase the player down like a melee.
+
+* Health Points:  
+* Armor Points:   
+* Attack Points:    
+* Attack Speed:  DPS  
+* Speed Points: 
 
 ### Death
 
 This enemy will always go after you if you don’t have visual contact with it but if it touches the player it will instakill the player.
 
+* Health Points: 
+* Armor Points:   
+* Attack Points:    
+* Attack Speed:  DPS  
+* Speed Points: 
 
 
 ## Items:  
