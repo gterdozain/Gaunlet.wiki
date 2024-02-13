@@ -9,10 +9,11 @@ The enemies appear from enemy spawners that can be destroyed, the enemy spawn ra
 # Controls:
 
 ## Movement:
-W: Up
-A: Left
-S: Down
-D: Right
+W: Up 
+A: Left 
+S: Down 
+D: Right 
+
 
 
 ## Combat:
