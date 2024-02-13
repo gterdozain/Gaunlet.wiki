@@ -9,17 +9,17 @@ The enemies appear from enemy spawners that can be destroyed, the enemy spawn ra
 # Controls:
 
 ## Movement:
-* W: Up 
-* A: Left 
-* S: Down 
-* D: Right 
+> * W: Up 
+> * A: Left 
+> * S: Down 
+> * D: Right 
 
 
 
 ## Combat:
-* Left Click: Main Attack
-* Right Click: Magic Attack
-* Space: Super Attack
+> * Left Click: Main Attack
+> * Right Click: Magic Attack
+> * Space: Super Attack
 
 
 
@@ -28,38 +28,38 @@ The Player will be able to choose between 4 diferent characters
 
 ### Character 1:
 
-* Health Points: 1000  
-* Armor Points: 30  
-* Attack Points: 50   
-* Attack Speed: 2 DPS  
-* Speed Points: 100 
+> * Health Points: 1000  
+> * Armor Points: 30  
+> * Attack Points: 50   
+> * Attack Speed: 2 DPS  
+> * Speed Points: 100 
 
 
 ### Character 2: 
 
-* Health Points: 10  
-* Armor Points: 4000  
-* Attack Points: 500   
-* Attack Speed: 0.5 DPS  
-* Speed Points: 1 
+> * Health Points: 10  
+> * Armor Points: 4000  
+> * Attack Points: 500   
+> * Attack Speed: 0.5 DPS  
+> * Speed Points: 1 
 
 
 ### Character 3:
 
-* Health Points: 700  
-* Armor Points: 20 
-* Attack Points: 20   
-* Attack Speed: 2.5 DPS  
-* Speed Points: 150  
+> * Health Points: 700  
+> * Armor Points: 20 
+> * Attack Points: 20   
+> * Attack Speed: 2.5 DPS  
+> * Speed Points: 150  
 
 
 ### Character 4:
 
-* Health Points: 1500  
-* Armor Points: 50  
-* Attack Points: 10   
-* Attack Speed: 5 DPS  
-* Speed Points: 175 
+> * Health Points: 1500  
+> * Armor Points: 50  
+> * Attack Points: 10   
+> * Attack Speed: 5 DPS  
+> * Speed Points: 175 
 
 
 ## Enemies: 
@@ -70,51 +70,51 @@ The Player will be able to choose between 4 diferent characters
 
 This enemy will go to attack you once he sees you and will chase you until he dies.
 
-* Health Points: 
-* Armor Points:   
-* Attack Points:    
-* Attack Speed:  DPS  
-* Speed Points:  
+> * Health Points: 
+> * Armor Points:   
+> * Attack Points:    
+> * Attack Speed:  DPS  
+> * Speed Points:  
 
 ### Ranger:
 
 This enemy will shoot you if you enter into its range of attack if it spots you.
 
-* Health Points:  
-* Armor Points:  
-* Attack Points:   
-* Attack Speed:  DPS  
-* Speed Points:  
+> * Health Points:  
+> * Armor Points:  
+> * Attack Points:   
+> * Attack Speed:  DPS  
+> * Speed Points:  
 
 ### Environmental
 
 This enemy will be like an obstacle that will damage the player overtime, if it touches the player
 
-* Health Points:  
-* Armor Points: 
-* Attack Points:   
-* Attack Speed: DPS  
-* Speed Points: 
+> * Health Points:  
+> * Armor Points: 
+> * Attack Points:   
+> * Attack Speed: DPS  
+> * Speed Points: 
 
 ### Tank
 
 This enemy will resist multiple attacks from the player but it won’t chase the player down like a melee.
 
-* Health Points:  
-* Armor Points:   
-* Attack Points:    
-* Attack Speed:  DPS  
-* Speed Points: 
+> * Health Points:  
+> * Armor Points:   
+> * Attack Points:    
+> * Attack Speed:  DPS  
+> * Speed Points: 
 
 ### Death
 
 This enemy will always go after you if you don’t have visual contact with it but if it touches the player it will instakill the player.
 
-* Health Points: 
-* Armor Points:   
-* Attack Points:    
-* Attack Speed:  DPS  
-* Speed Points: 
+> * Health Points: 
+> * Armor Points:   
+> * Attack Points:    
+> * Attack Speed:  DPS  
+> * Speed Points: 
 
 
 ## Items:  
