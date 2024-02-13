@@ -122,20 +122,20 @@ There is a total of 5 items:
 
 > * Health potion
 >
->  Cures your health
+>  Cures your health by +15 HP.
 >
 > *  Armor 
 >
->  Increases your damage reduction
+>  Increases your armor by +20.
 >
 > *  Mana
 >
->   Adds temporal mana to cast spells 
+>   You can use a spell.
 >
 > *  Super Attack
 >
->   A special attack that kills everything in a radius, consumes all your mana 
+>   A special attack that kills everything in a radius, consumes all your mana.
 >
 > * Gold 
 >
->   Adds to your score
+>   Adds to your score by +50.
