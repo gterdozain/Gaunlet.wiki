@@ -120,4 +120,22 @@ This enemy will always go after you if you don’t have visual contact with it b
 ## Items:  
 5
 
- 
+* Health potion
+
+**  Cures your health
+
+*  Armor 
+
+** Increases your damage reduction
+
+*  Mana
+
+**  Adds temporal mana to cast spells 
+
+*  Super Attack
+
+**  A special attack that kills everything in a radius, consumes all your mana 
+
+* Gold 
+
+**  Adds to your score
