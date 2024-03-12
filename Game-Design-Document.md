@@ -1,3 +1,8 @@
+
+[Game Design Document](https://docs.google.com/document/d/1Ukiq3udPBtIgtWByUUM857PnGJLvC_HZwW4G9ZHrXk4/edit?usp=sharing)
+
+
+
 # Gameplay Explanation: # 
 The player will choose a player character to start, once the game starts the player will have a score of 0 and for killing an enemy that adds 100 points to the score, stepping over the gold you add 500 points in the score.
 
